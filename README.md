@@ -1,5 +1,7 @@
 # ruen
 
+English | [Русский](README.ru.md)
+
 A small pre-send translator and compressor for prompts. Write a rough draft in
 Russian, press a hotkey, and get a short, unambiguous English prompt to send to
 Claude Code, Codex, Gemini CLI, Qwen or a web chat.
